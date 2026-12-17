@@ -36,6 +36,11 @@ Bench: **i5-12400F (6C/12T)**, **32 GB DDR4**, **RX 6650 XT (8 GB)**, **NVMe SSD
    ```bash
    python3 proxy/proxy.py
    ```
+## Article & Discussion
+* **Full Russian guide, architecture notes & benchmarks:** [Запускаем Qwen4-35B и Qwen3.8-Flash-Next 125B на AMD RX 6650 XT (Habr)](https://habr.com/ru/articles/1120972/)
+
+---
+*If this setup helped you run large MoE models locally, consider giving the repo a ⭐!*
 
 ## Credits
 * Built on **[Strata Engine](https://github.com/Niko1221/Strata)** by **[Niko1221](https://github.com/Niko1221)** — thanks for the native C++/HIP RDNA 2 backend, `--mmap-experts`, `q4_0` KV-cache, and `dflash2` speculative decoding.
